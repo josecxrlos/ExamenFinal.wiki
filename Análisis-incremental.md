@@ -10,7 +10,7 @@ Permite entregar al cliente un producto más rápido en comparación del modelo 
 
 Permite construir el proyecto en etapas incrementales en donde cada etapa agrega una funcionalidad.
 
-![Modelos de Procesos: Prescriptivo – INGENIERÍA DEL SOFTWARE](Aspose.Words.0b2e61f8-bdb3-4842-9766-ea19b1846397.001.png)
+![](https://github.com/josecxrlos/ExamenFinal/blob/main/IMAGENES/Aspose.Words.0b2e61f8-bdb3-4842-9766-ea19b1846397.001.png)
 
 **¿Por qué se eligió la metodología incremental?**
 
