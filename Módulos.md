@@ -4,7 +4,7 @@
 
 - En esta pantalla se muestran los paquetes disponibles, donde al ingresar a alguna, se muestra una ventana de compra.
 
-![](Aspose.Words.aa49f753-16cb-4018-af44-3214d93f4d47.001.png)
+![](https://github.com/josecxrlos/ExamenFinal/blob/main/IMAGENES/principal.png)
 
 **Pantalla de compra**
 
