@@ -1,0 +1,19 @@
+**Módulos**
+
+**Pantalla principal**
+
+- En esta pantalla se muestran los paquetes disponibles, donde al ingresar a alguna, se muestra una ventana de compra.
+
+![](Aspose.Words.aa49f753-16cb-4018-af44-3214d93f4d47.001.png)
+
+**Pantalla de compra**
+
+- Ingresando sus datos de tarjeta, se efectúa la compra del paquete. Para ejemplificar muestro la pantalla de 10 juegos.
+
+![](Aspose.Words.aa49f753-16cb-4018-af44-3214d93f4d47.002.png)
+
+**Pantalla para canjear juegos**
+
+- El método será mediante QR qué, una vez leído, descontará los juegos del paquete comprado y contará las veces que se utiliza un juego, cuando sea el paquete de juegos ilimitados, solo se hará lo segundo.
+
+![](Aspose.Words.aa49f753-16cb-4018-af44-3214d93f4d47.003.png)
