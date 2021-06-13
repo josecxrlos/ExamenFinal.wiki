@@ -10,7 +10,7 @@
 
 - Ingresando sus datos de tarjeta, se efectúa la compra del paquete. Para ejemplificar muestro la pantalla de 10 juegos.
 
-![](Aspose.Words.aa49f753-16cb-4018-af44-3214d93f4d47.002.png)
+![](https://github.com/josecxrlos/ExamenFinal/blob/main/IMAGENES/compra.png)
 
 **Pantalla para canjear juegos**
 
