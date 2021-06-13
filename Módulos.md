@@ -16,4 +16,4 @@
 
 - El método será mediante QR qué, una vez leído, descontará los juegos del paquete comprado y contará las veces que se utiliza un juego, cuando sea el paquete de juegos ilimitados, solo se hará lo segundo.
 
-![](Aspose.Words.aa49f753-16cb-4018-af44-3214d93f4d47.003.png)
+![](https://github.com/josecxrlos/ExamenFinal/blob/main/IMAGENES/canjeo.png)
